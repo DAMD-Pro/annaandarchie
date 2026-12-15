@@ -1,5 +1,30 @@
 export default function Team() {
-  return (<>
-<section id="team" className="section team"><div className="shell"><div className="section-intro"><div><p className="eyebrow">06 / THE ORIGINAL TEAM</p><h2>Sport meets<br />storytelling.</h2></div><p>The original pitch brings together education, animation, illustration and commercial experience.</p></div><div className="team-grid"><article><img src="/images/david.webp" alt="David Steadman — photograph from the original pitch bible" loading="lazy" /><span className="tag">Creator</span><h3>David Steadman</h3><p>A physical education teacher and the creator of Anna &amp; Archie, driven by the belief that there is a sport for everyone.</p></article><article><img src="/images/king-bee.webp" alt="King Bee — photograph from the original pitch bible" loading="lazy" /><span className="tag">Animation studio</span><h3>King Bee</h3><p>The animation studio named in the original pitch, with Martyn Niman leading original-show ideas and development at the time.</p></article><article><img src="/images/dan.webp" alt="Dan Bramall — photograph from the original pitch bible" loading="lazy" /><span className="tag">Illustration &amp; design</span><h3>Dan Bramall</h3><p>Also known as The Scribbler, an illustrator and graphic designer whose work includes children’s publishing.</p></article><article><img src="/images/paul.webp" alt="Paul Fray — photograph from the original pitch bible" loading="lazy" /><span className="tag">Commercial experience</span><h3>Paul Fray</h3><p>A commercial business background and a passion for encouraging children into sport.</p></article></div><p className="fineprint">Team as credited in the 2019 pitch bible. Current availability and production arrangements are to be confirmed.</p></div></section>
-  </>);
+  return (
+    <section id="team" className="section team">
+      <div className="shell">
+        <div className="section-intro">
+          <div>
+            <p className="eyebrow">06 / THE TEAM</p>
+            <h2>Sport meets<br />storytelling.</h2>
+          </div>
+          <p>Bringing together physical education, creative direction and visual storytelling.</p>
+        </div>
+        <div className="team-grid">
+          <article>
+            <img src="/images/david.webp" alt="David Steadman — photograph from the original pitch bible" loading="lazy" />
+            <span className="tag">Creator</span>
+            <h3>David Steadman</h3>
+            <p>A physical education teacher and the creator of Anna &amp; Archie, driven by the belief that there is a sport for everyone.</p>
+          </article>
+          <article>
+            <img src="/images/bret-painter.webp" alt="Portrait of Bret Painter" loading="lazy" />
+            <span className="tag">Art &amp; creative direction</span>
+            <h3>Bret Painter</h3>
+            <p>A senior art director and visual storyteller with over 20 years’ experience across editorial graphics, design, motion and interactive media, including The Independent, i and Metro. Bret brings a visual-first approach to shaping the world of Jump In.</p>
+          </article>
+        </div>
+        <p className="fineprint">Wider production team and arrangements are to be confirmed.</p>
+      </div>
+    </section>
+  );
 }
