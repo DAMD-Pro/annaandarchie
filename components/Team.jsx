@@ -11,7 +11,7 @@ export default function Team() {
         </div>
         <div className="team-grid">
           <article>
-            <img src="/images/david.webp" alt="David Steadman — photograph from the original pitch bible" loading="lazy" />
+            <img src="/images/david.webp" alt="David Steadman" loading="lazy" />
             <span className="tag">Creator</span>
             <h3>David Steadman</h3>
             <p>A physical education teacher and the creator of Anna &amp; Archie, driven by the belief that there is a sport for everyone.</p>
